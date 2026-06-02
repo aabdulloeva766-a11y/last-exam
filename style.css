@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    font-family:Arial, Helvetica, sans-serif, cursive;
+}
+button{
+    background-color: rgb(11, 197, 11);
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 30px;
+    width: 300px;
+}
+h2{
+    padding: 20px;
+}
+header{
+    display: flex;
+
+}
+.section{
+    display: flex;
+}
+.img{
+    width: 200px;
+}
+.d1{
+    display: flex;
+    padding: 10px;
+    color: #fff;
+}
+div{
+    padding: 10px;
+}
+
+.kll{
+    display: flex;
+      background-color: rgb(4, 175, 56);
+      padding: 30px;
+      margin: 30px;
+      border-radius: 10px;
+
+}
+.jkk{
+    display: flex;
+      background-color: rgb(66, 108, 224);
+            padding: 30px;
+      margin: 30px;
+border-radius: 10px;
+}
+.tt{
+    padding: 20px;
+}
+svg{
+    width: 70px;
+}
+.d2, .d3{
+    display: flex;
+}
+.d2 div{
+    padding: 20px;
+    box-shadow: 0px 0px 10px grey;
+    width: 500px;
+}
+h1{
+    padding: 20px;
+}
+.d3 div{
+    padding: 20px;
+    box-shadow: 0px 0px 10px grey;
+    width: 350px;
+}
+.sec7{
+    background-color: #000;
+    color: #fff;
+    padding: 50px;
+    display: flex;
+}
+.sec7 h1{
+    font-style: 67px;
+}
+.sec7 p{
+    font-size: 36px;
+}
+input{
+    width: 300px;
+    border-radius: 10px;
+}
+.sec8{
+    background-color: #000;
+    color: #fff;
+    display: flex;
+}
+.sec9{
+    display: flex;
+    background-color: rgb(12, 187, 12);
+    color: #fff;
+}
+.sec9 div{
+    padding: 20px;
+}
+@media{
+    div{
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+}
